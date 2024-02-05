@@ -1,5 +1,3 @@
-# RavePossum's pokeemerald-expansion branches
-
 This is a feature branch repo for [RHH's pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion) based on [pret's](https://pret.github.io/) pokeemerald decomp.
 
 # Branches
