@@ -20,7 +20,7 @@ Then sort out any merge conflicts and commit the merge.
 ![bwsummaryscreendemo2](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/08a00b47-5f55-4867-9002-943d83aefff2)
 ![bwsummaryscreendemo3](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/c6d84b79-1269-4fff-9235-2381c4a27b89)
 
-- **Please credit myself and the other creators credited if you used this.**
+- **Please credit myself and the other creators credited if you use this.**
 - This is only for pokeemerald-expansion - [please go here for the vanilla pokeemerald version.](https://github.com/ravepossum/pokeemerald/tree/bw_summary_screen)
 
 - This is a demake of the summary screen from Gen 5. It is based heavily on the work of [Againsts's classic binary resource](https://www.pokecommunity.com/threads/fr-bw-summary-screen.399121/) for FRLG and uses most of its tiles with a few extra Emerald-specific ones I've created. 
