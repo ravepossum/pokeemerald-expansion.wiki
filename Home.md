@@ -2,11 +2,50 @@
 
 This is a feature branch repo for [RHH's pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion) based on [pret's](https://pret.github.io/) pokeemerald decomp.
 
+## Install instructions for any branch:
+
+With a clean working directory, run the following commands:
+```bash
+git remote add ravepossum https://github.com/ravepossum/pokeemerald-expansion.git
+git pull ravepossum <branch name goes here>
+```
+
+Then sort out any merge conflicts and commit the merge.
+
 # Branches
 
+## bw_summary_screen_expansion
+
+![bwsummaryscreendemo1](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/465da9f0-d3c9-454a-999b-4d136e514536)
+![bwsummaryscreendemo2](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/08a00b47-5f55-4867-9002-943d83aefff2)
+![bwsummaryscreendemo3](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/c6d84b79-1269-4fff-9235-2381c4a27b89)
+
+- **Please credit myself and the other creators credited if you used this.**
+- This is only for pokeemerald-expansion - [please go here for the vanilla pokeemerald version.](https://github.com/ravepossum/pokeemerald/tree/bw_summary_screen)
+
+- This is a demake of the summary screen from Gen 5. It is based heavily on the work of [Againsts's classic binary resource](https://www.pokecommunity.com/threads/fr-bw-summary-screen.399121/) for FRLG and uses most of its tiles with a few extra Emerald-specific ones I've created. 
+- It features configs in `include/bw_summary_screen.h` for things like:
+    - Auto-formatting move descriptions
+    - Nature colors and arrows
+    - PSS icons
+    - Showing IV/EVs
+    - showing stat grades
+    - Decapitalization
+- NOTE: This completely replaces the file used by the summary screen, so you will no longer receive updates to the summary screen from pokeemerald-expansion. I plan to keep this branch up-to-date with expansion but I cannot promise it will be updated in a particular timeframe. Additionally, I will *only* be supporting the master branch of expansion for this - not upcoming.
+- I plan to continue to work on this to add a few more things like a friendship display, support for longer move descriptions, and support for displaying hidden power.
+- Credits:
+    - Againsts (tiles)
+    - Sphericalice (grade sprites)
+    - Vexx (auto-format code)
+    - buffelsaft (IV/EV code)
+    - dizzyegg (nature color code)
+    - zeturic (wrapping summary screen)
+    - greenphx9 (referencing code in their pokefirered version)
+
 ## hgss_dex_darkest_mode
+
+![Darkest mode screenshot](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/1bbeb9cc-9bda-4a42-bf42-557822601d5d)
 
 - This adds a *darkest* mode to the HGSS Pokedex and refactors the color modes of the HGSS dex to make it a bit easier to add new color schemes.
 - Simply pull the branch and change HGSS_COLOR_MODE to select the color you want. You could make it an in-game option pretty easily too.
 
-![Darkest mode screenshot](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/1bbeb9cc-9bda-4a42-bf42-557822601d5d)
