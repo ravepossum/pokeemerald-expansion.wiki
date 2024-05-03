@@ -33,6 +33,7 @@ Then sort out any merge conflicts and commit the merge.
     - Decapitalization
 - NOTE: This completely replaces the file used by the summary screen, so you will no longer receive updates to the summary screen from pokeemerald-expansion. I plan to keep this branch up-to-date with expansion but I cannot promise it will be updated in a particular timeframe. Additionally, I will *only* be supporting the master branch of expansion for this - not upcoming.
 - I plan to continue to work on this to add a few more things like a friendship display, support for longer move descriptions, and support for displaying hidden power.
+- Please reach out to me on discord @ravepossum if you find any bugs.
 - Credits:
     - Againsts (tiles)
     - Sphericalice (grade sprites)
