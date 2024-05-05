@@ -29,8 +29,9 @@ Then sort out any merge conflicts and commit the merge.
     - Nature colors and arrows
     - PSS icons
     - Showing IV/EVs
-    - showing stat grades
+    - Showing stat grades
     - Decapitalization
+    - Showing an icon to indicate friendship level
 - NOTE: This completely replaces the file used by the summary screen, so you will no longer receive updates to the summary screen from pokeemerald-expansion. I plan to keep this branch up-to-date with expansion but I cannot promise it will be updated in a particular timeframe. Additionally, I will *only* be supporting the master branch of expansion for this - not upcoming.
 - I plan to continue to work on this to add a few more things like a friendship display, support for longer move descriptions, and support for displaying hidden power.
 - Please reach out to me on discord @ravepossum if you find any bugs.
@@ -38,10 +39,11 @@ Then sort out any merge conflicts and commit the merge.
     - Againsts (tiles)
     - Sphericalice (grade sprites)
     - Vexx (auto-format code)
-    - buffelsaft (IV/EV code)
-    - dizzyegg (nature color code)
-    - zeturic (wrapping summary screen)
-    - greenphx9 (referencing code in their pokefirered version)
+    - Buffelsaft (IV/EV code)
+    - Dizzyegg (nature color code)
+    - Zeturic (wrapping summary screen)
+    - Greenphx9 (referencing code in their pokefirered version)
+    - Skeli (graphic for heart indicator based on Unbound's)
 
 ## hgss_dex_darkest_mode
 
