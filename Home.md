@@ -46,6 +46,7 @@ Then sort out any merge conflicts and commit the merge.
     - Zeturic (wrapping summary screen)
     - Greenphx9 (referencing code in their pokefirered version)
     - Skeli (graphic for heart indicator based on Unbound's)
+    - Zatsu (Tera type icons)
 
 ## hgss_dex_darkest_mode
 
