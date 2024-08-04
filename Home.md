@@ -2,7 +2,7 @@
 
 This is a feature branch repo for [RHH's pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion) based on [pret's](https://pret.github.io/) pokeemerald decomp.
 
-These are currently up-to-date with pokeemerald-expansion version 1.8.5. I would highly **highly** recommend making sure you're up-to-date before pulling.
+These are currently up-to-date with pokeemerald-expansion version 1.9.0. I would highly **highly** recommend making sure you're up-to-date before pulling.
 
 ## Install instructions for any branch:
 
