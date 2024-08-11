@@ -2,7 +2,9 @@
 
 This is a feature branch repo for [RHH's pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion) based on [pret's](https://pret.github.io/) pokeemerald decomp.
 
-These are currently up-to-date with pokeemerald-expansion version 1.9.0. I would highly **highly** recommend making sure you're up-to-date before pulling.
+These are all currently up-to-date with pokeemerald-expansion version 1.9.0. I would highly **highly** recommend making sure you're up-to-date before pulling.
+
+Please credit me and any other creators listed if you use any of these branches. Also, please reach out to me on discord @ravepossum if you find any bugs with them.
 
 ## Install instructions for any branch:
 
@@ -22,7 +24,6 @@ Then sort out any merge conflicts and commit the merge.
 ![bwsummaryscreendemo2](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/08a00b47-5f55-4867-9002-943d83aefff2)
 ![bwsummaryscreendemo3](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/c6d84b79-1269-4fff-9235-2381c4a27b89)
 
-- **Please credit myself and the other creators credited if you use this.**
 - This is only for pokeemerald-expansion - [please go here for the vanilla pokeemerald version.](https://github.com/ravepossum/pokeemerald/tree/bw_summary_screen)
 
 - This is a demake of the summary screen from Gen 5. It is based heavily on the work of [Againsts's classic binary resource](https://www.pokecommunity.com/threads/fr-bw-summary-screen.399121/) for FRLG and uses most of its tiles with a few extra Emerald-specific ones I've created. 
@@ -36,7 +37,6 @@ Then sort out any merge conflicts and commit the merge.
     - Showing an icon to indicate friendship level
 - NOTE: This completely replaces the file used by the summary screen, so you will no longer receive updates to the summary screen from pokeemerald-expansion. I plan to keep this branch up-to-date with expansion but I cannot promise it will be updated in a particular timeframe. Additionally, I will *only* be supporting the master branch of expansion for this - not upcoming.
 - I plan to continue to work on this to add a few more things like support for longer move descriptions and support for displaying hidden power.
-- Please reach out to me on discord @ravepossum if you find any bugs.
 - Credits:
     - Againsts (tiles)
     - Sphericalice (grade sprites)
@@ -48,10 +48,17 @@ Then sort out any merge conflicts and commit the merge.
     - Skeli (graphic for heart indicator based on Unbound's)
     - Zatsu (Tera type icons)
 
+## hgss_battle_ui
+
+![hgss_battle_ui](https://github.com/user-attachments/assets/d264d5eb-8dee-463d-b8cf-8c1f05b1eded)
+
+- This is a demake of HGSS's battle UI.
+- Single, double, and safari battles are all implemented.
+- All of the battle gimmicks in pokeemerald-expansion are implemented.
+
 ## hgss_dex_darkest_mode
 
 ![Darkest mode screenshot](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/1bbeb9cc-9bda-4a42-bf42-557822601d5d)
 
 - This adds a *darkest* mode to the HGSS Pokedex and refactors the color modes of the HGSS dex to make it a bit easier to add new color schemes.
 - Simply pull the branch and change HGSS_COLOR_MODE to select the color you want. You could make it an in-game option pretty easily too.
-
