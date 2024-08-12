@@ -19,6 +19,7 @@ Then sort out any merge conflicts and commit the merge.
 # Branches
 
 ## bw_summary_screen_expansion
+- [Branch link](https://github.com/ravepossum/pokeemerald-expansion/tree/bw_summary_screen_expansion)
 
 ![bwsummaryscreendemo1](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/465da9f0-d3c9-454a-999b-4d136e514536)
 ![bwsummaryscreendemo2](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/08a00b47-5f55-4867-9002-943d83aefff2)
@@ -49,6 +50,7 @@ Then sort out any merge conflicts and commit the merge.
     - Zatsu (Tera type icons)
 
 ## hgss_battle_ui_expansion
+- [Branch link](https://github.com/ravepossum/pokeemerald-expansion/tree/hgss_battle_ui_expansion)
 
 ![hgss_battle_ui](https://github.com/user-attachments/assets/d264d5eb-8dee-463d-b8cf-8c1f05b1eded)
 
@@ -57,6 +59,7 @@ Then sort out any merge conflicts and commit the merge.
 - All of the battle gimmicks in pokeemerald-expansion are implemented.
 
 ## hgss_dex_darkest_mode
+- [Branch link](https://github.com/ravepossum/pokeemerald-expansion/tree/hgss_dex_darkest_mode)
 
 ![Darkest mode screenshot](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/1bbeb9cc-9bda-4a42-bf42-557822601d5d)
 
