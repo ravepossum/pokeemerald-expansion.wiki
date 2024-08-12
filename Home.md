@@ -48,7 +48,7 @@ Then sort out any merge conflicts and commit the merge.
     - Skeli (graphic for heart indicator based on Unbound's)
     - Zatsu (Tera type icons)
 
-## hgss_battle_ui
+## hgss_battle_ui_expansion
 
 ![hgss_battle_ui](https://github.com/user-attachments/assets/d264d5eb-8dee-463d-b8cf-8c1f05b1eded)
 
