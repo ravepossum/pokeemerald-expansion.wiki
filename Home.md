@@ -48,6 +48,7 @@ Then sort out any merge conflicts and commit the merge.
     - Greenphx9 (referencing code in their pokefirered version)
     - Skeli (graphic for heart indicator based on Unbound's)
     - Zatsu (Tera type icons)
+    - Lhea (status icons)
 
 ## hgss_battle_ui_expansion
 - [Branch link](https://github.com/ravepossum/pokeemerald-expansion/tree/hgss_battle_ui_expansion)
