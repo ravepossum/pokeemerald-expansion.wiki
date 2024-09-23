@@ -21,9 +21,9 @@ Then sort out any merge conflicts and commit the merge.
 ## bw_summary_screen_expansion
 - [Branch link](https://github.com/ravepossum/pokeemerald-expansion/tree/bw_summary_screen_expansion)
 
-![bwsummaryscreendemo1](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/465da9f0-d3c9-454a-999b-4d136e514536)
-![bwsummaryscreendemo2](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/08a00b47-5f55-4867-9002-943d83aefff2)
-![bwsummaryscreendemo3](https://github.com/ravepossum/pokeemerald-expansion/assets/145081120/c6d84b79-1269-4fff-9235-2381c4a27b89)
+![newbwss1](https://github.com/user-attachments/assets/e1144b28-977c-4fc7-b8a0-4e27fc4c0d7f)
+![newbwss2](https://github.com/user-attachments/assets/6e564a90-19dd-4804-9846-9d2b2bd1dc24)
+![newbwss3](https://github.com/user-attachments/assets/69de7298-f9f6-4096-924d-c0260c746fe3)
 
 - This is only for pokeemerald-expansion - [please go here for the vanilla pokeemerald version.](https://github.com/ravepossum/pokeemerald/tree/bw_summary_screen)
 
@@ -36,7 +36,12 @@ Then sort out any merge conflicts and commit the merge.
     - Showing stat grades
     - Decapitalization
     - Showing an icon to indicate friendship level
+    - Scrolling animated background
+    - Alpha blending UI
+    - Mon idle animations
+    - Mon shadows
 - NOTE: This completely replaces the file used by the summary screen, so you will no longer receive updates to the summary screen from pokeemerald-expansion. I plan to keep this branch up-to-date with expansion but I cannot promise it will be updated in a particular timeframe. Additionally, I will *only* be supporting the master branch of expansion for this - not upcoming.
+- I have refactored the graphics and this is now on the "V2" of sorts. If you prefer the old look, it still exists under the `bw_summary_screen_old` branch. This is the only branch I will support going forward.
 - I plan to continue to work on this to add a few more things like support for longer move descriptions and support for displaying hidden power.
 - Credits:
     - Againsts (tiles)
