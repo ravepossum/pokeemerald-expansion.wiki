@@ -41,7 +41,7 @@ Then sort out any merge conflicts and commit the merge.
     - Mon idle animations
     - Mon shadows
 - NOTE: This completely replaces the file used by the summary screen, so you will no longer receive updates to the summary screen from pokeemerald-expansion. I plan to keep this branch up-to-date with expansion but I cannot promise it will be updated in a particular timeframe. Additionally, I will *only* be supporting the master branch of expansion for this - not upcoming.
-- I have refactored the graphics and this is now on the "V2" of sorts. If you prefer the old look, it still exists under the `bw_summary_screen_old` branch. This is the only branch I will support going forward.
+- I have refactored the graphics and this is now a "V2" of sorts. If you prefer the old look, it still exists under the `bw_summary_screen_old` branch. This is the only branch I will support going forward.
 - I plan to continue to work on this to add a few more things like support for longer move descriptions and support for displaying hidden power.
 - Credits:
     - Againsts (tiles)
